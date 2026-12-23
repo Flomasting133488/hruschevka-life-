@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "khrushchevka_life",
+  "version": "${version}",
+  "name": "Хрущёвка Life",
+  "description": "Рофляный мод: ипотека на хрущёвку, казино в телефоне, шаурма, воровство, ломбард, менты и велосипед.",
+  "authors": ["Khrushchevka Team"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.khrushchevkalife.KhrushchevkaLife"],
+    "client": ["com.example.khrushchevkalife.client.KhrushchevkaLifeClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

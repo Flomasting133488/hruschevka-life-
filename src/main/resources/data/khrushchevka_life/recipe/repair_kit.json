@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["IPI", "PBP", "IPI"],
+  "key": {
+    "I": {"item": "minecraft:iron_ingot"},
+    "P": {"item": "minecraft:paper"},
+    "B": {"item": "minecraft:bucket"}
+  },
+  "result": {"id": "khrushchevka_life:repair_kit", "count": 1}
+}

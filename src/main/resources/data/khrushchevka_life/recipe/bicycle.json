@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [" HS", "IFI", "WBW"],
+  "key": {
+    "H": {"item": "minecraft:iron_bars"},
+    "S": {"item": "minecraft:leather"},
+    "I": {"item": "minecraft:iron_ingot"},
+    "F": {"item": "minecraft:chain"},
+    "W": {"item": "minecraft:black_wool"},
+    "B": {"item": "minecraft:iron_block"}
+  },
+  "result": {"id": "khrushchevka_life:bicycle", "count": 1}
+}

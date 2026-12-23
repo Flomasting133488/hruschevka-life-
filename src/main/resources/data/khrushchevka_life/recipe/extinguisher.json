@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [" R ", "IWI", "III"],
+  "key": {
+    "R": {"item": "minecraft:redstone"},
+    "I": {"item": "minecraft:iron_ingot"},
+    "W": {"item": "minecraft:water_bucket"}
+  },
+  "result": {"id": "khrushchevka_life:extinguisher", "count": 1}
+}
